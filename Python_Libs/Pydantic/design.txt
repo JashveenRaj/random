@@ -1,0 +1,32 @@
+What we'll be building: A Python application that allows you to:
+
+Add a student.
+Validate student information.
+Update student details.
+Store student marks.
+Calculate grades.
+Display student information.
+Reject invalid data automatically.
+
+Concepts we learn in Pydantic through this:
+
+BaseModel - Student model
+Field types - Name, age, email
+Field() - Age and marks constraints
+field_validator - Validate name and email
+model_validator - Validate total marks
+Optional fields - Student phone number
+model_dump() - Convert model into dictionary
+model_validate() - Validate dictionary data
+ValidationError - Handle invalid input
+Nested models - Student address
+
+3. Project structure
+
+student_management/
+│
+├── main.py
+├── models.py
+├── validators.py
+├── student_service.py
+└── students.json

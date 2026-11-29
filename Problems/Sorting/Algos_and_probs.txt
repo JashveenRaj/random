@@ -1,0 +1,45 @@
+1. Bubble Sort
+Compare adjacent elements and swap them.
+Interview focus: loops, swapping, optimization.
+ 
+2. Insertion Sort
+Insert each element into its correct position.
+Interview focus: shifting elements.
+ 
+3. Merge Sort
+Divide the array and merge sorted halves.
+Interview focus: recursion and divide-and-conquer.
+ 
+4. Quick Sort
+Choose a pivot and partition the array.
+Interview focus: partition logic and recursion.
+ 
+5. Heap Sort
+Build a heap and repeatedly extract the maximum.
+Interview focus: heap operations.
+
+Most-used Python sorting techniques
+
+sort() - arr.sort()
+sorted() - sorted(arr)
+Reverse sorting - sorted(arr, reverse=True)
+Custom sorting - sorted(arr, key=len)
+Lambda sorting - sorted(arr, key=lambda x: x[1])
+Heap sorting - heapq
+Partial sorting - heapq.nsmallest()
+
+Important: Python's built-in sort() and sorted() use Timsort, a hybrid sorting algorithm based on merge sort 
+and insertion sort. Its worst-case time complexity is O(n log n).
+
+Common sorting interview problems
+
+Sort an array in ascending order.
+Sort an array in descending order.
+Sort an array without using sort() or sorted().
+Find the second-largest element.
+Sort an array containing only 0s, 1s and 2s.
+Merge two sorted arrays.
+Find the Kth largest element.
+Sort an array of 0s, 1s and 2s (Dutch National Flag).
+Sort strings by their length.
+Merge overlapping intervals.
