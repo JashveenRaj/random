@@ -1,0 +1,9 @@
+- Linear traversal and finding the target
+- Done with a simple for loop
+- Used for unsorted arrays,lists
+
+Types of Problems covered:
+- Searching element in Array
+- Searching charecter in String
+- Searching elements in Range
+- Searching elements in 2d Array
